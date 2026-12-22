@@ -2,7 +2,7 @@
 
 A full-stack automated lead generation and distribution platform built with **Next.js (App Router)**, **TypeScript**, **PostgreSQL**, and **Prisma ORM**.
 
-> **Live Demo URL:** `https://YOUR-VERCEL-APP.vercel.app` *(update after deploying)*  
+> **Live Demo URL:** https://prowider-lead-distribution-five.vercel.app/  
 > **GitHub Repository:** https://github.com/AnujSix/prowider-lead-distribution  
 > **Protected `/test-tools` Admin Key:** Share privately with evaluator (configured via `TEST_ADMIN_KEY` environment variable)
 
