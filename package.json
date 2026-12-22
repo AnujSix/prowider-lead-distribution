@@ -1,0 +1,44 @@
+{
+  "name": "prowider-lead-distribution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prowider – Lead Generation & Automatic Distribution System",
+  "scripts": {
+    "dev": "node ./node_modules/next/dist/bin/next dev",
+    "build": "node ./node_modules/prisma/build/index.js generate && node ./node_modules/next/dist/bin/next build",
+    "start": "node ./node_modules/next/dist/bin/next start",
+    "lint": "node ./node_modules/next/dist/bin/next lint",
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit",
+    "postinstall": "node ./node_modules/prisma/build/index.js generate",
+    "db:generate": "node ./node_modules/prisma/build/index.js generate",
+    "db:migrate:dev": "node ./node_modules/prisma/build/index.js migrate dev",
+    "db:migrate:deploy": "node ./node_modules/prisma/build/index.js migrate deploy",
+    "db:push": "node ./node_modules/prisma/build/index.js db push",
+    "db:seed": "node ./node_modules/tsx/dist/cli.mjs prisma/seed.ts",
+    "test": "node ./node_modules/tsx/dist/cli.mjs --test tests/allocation-engine.test.ts tests/webhook-and-validation.test.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.10.1",
+    "dotenv": "^16.5.0",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "eslint": "^9.28.0",
+    "eslint-config-next": "^15.3.5",
+    "prisma": "^6.10.1",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  }
+}
